@@ -2,7 +2,7 @@
 
 Development tooling for Heron. Not part of the bot. `run.py`, `analyze.py`,
 `check_bot.py`, `hosts.json` and `harness/` come from Strategos
-(`~/Work/strategos/tools` at 6f8f24d), adapted to Heron; their help texts
+(`~/Projects/strategos/tools` at 6f8f24d), adapted to Heron; their help texts
 still mention a few Strategos tools not brought over (`identity.py`,
 `gather.py`...).
 

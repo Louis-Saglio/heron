@@ -56,8 +56,8 @@ waterLevel). The engine would pick Daytime and Landscape at random, so they
 are drawn per seed; the others take the map's default; -S overrides any of
 them for the maps that have the option.
 
-AI mods: heron is this repo's bot/ (or -m heron=DIR); strategos is ~/Work/strategos at a commit (-m strategos=GIT_DIR@REV, default HEAD); brennus is
-~/Work/brennus at a commit (-m brennus=GIT_DIR@REV, default HEAD), with its
+AI mods: heron is this repo's bot/ (or -m heron=DIR); strategos is ~/Projects/strategos at a commit (-m strategos=GIT_DIR@REV, default HEAD); brennus is
+~/Projects/brennus at a commit (-m brennus=GIT_DIR@REV, default HEAD), with its
 own harness scripts stripped so only its AI is mounted. Every mod used is
 snapshotted into OUTDIR/mods/ once (provenance in OUTDIR/batch.json), so
 editing the sources during a batch cannot leak into it. The scenario mod
@@ -540,9 +540,9 @@ def snapshot_mods(outdir, ais, sources, limit, map_interval, resign, scenarios=F
         if ai == "heron" and not src:
             src = os.path.join(REPO, "bot")
         if ai == "brennus" and not src:
-            src = os.path.expanduser("~/Work/brennus") + "@HEAD"
+            src = os.path.expanduser("~/Projects/brennus") + "@HEAD"
         if ai == "strategos" and not src:
-            src = os.path.expanduser("~/Work/strategos") + "@HEAD"
+            src = os.path.expanduser("~/Projects/strategos") + "@HEAD"
         if not src:
             die(f"no mod source for AI {ai!r} (-m {ai}=DIR)")
         if "@" in src:

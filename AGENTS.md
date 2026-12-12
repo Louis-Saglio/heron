@@ -137,7 +137,7 @@ disagrees with it is a bug.
 - **Original work.** The bot is written from the specification. Do not copy
   code from Petra, Brennus or Strategos, and do not port Strategos
   subsystems: reading them to understand the AI interface or an opponent is
-  fine. Tooling may be taken from Strategos (`~/Work/strategos/tools`,
+  fine. Tooling may be taken from Strategos (`~/Projects/strategos/tools`,
   `scenarios/`), adapted and documented here.
 - **Decision cadence**: the bot decides on one turn out of 8, staggered by
   player id like Petra (`simulation/ai/petra/_petrabot.js`,
@@ -208,8 +208,8 @@ disagrees with it is a bug.
   previous commit are not enough: the distance to what is possible is what
   matters.
 - **The whole bot**: matches against Petra (Very Hard = difficulty 5, which
-  also gathers 56 % faster; every behaviour), Brennus (`~/Work/brennus` at a
-  pinned commit), Strategos (`~/Work/strategos` at a pinned commit) and
+  also gathers 56 % faster; every behaviour), Brennus (`~/Projects/brennus` at a
+  pinned commit), Strategos (`~/Projects/strategos` at a pinned commit) and
   Heron's previous versions; paired on the same seeds, judged first on the
   metric the change targets, then on results. Rotate seeds, civs, maps,
   biomes and settings; never tune on one configuration. A win that relies
